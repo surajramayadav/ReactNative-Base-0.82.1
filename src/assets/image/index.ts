@@ -1,0 +1,6 @@
+export const girl1 = require('./girl1.jpg')
+export const girl2 = require('./girl2.jpeg')
+export const girl3 = require('./girl3.jpeg')
+export const girl4 = require('./girl4.jpeg')
+export const message = require('./message.png')
+export const otp = require('./otp.png')
